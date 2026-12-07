@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#100b20">
+  <meta name="description" content="Study Hub — a focused study space for CBSE Class 10 and Class 12 students.">
+  <title>STUDY HUB — Learn. Practice. Achieve.</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Study Hub home"><span class="brand-mark">S</span><span>STUDY<span class="brand-accent">HUB</span></span></a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#dashboard" data-i18n="navHome">Home</a><a href="#library" data-i18n="navLibrary">Library</a>
+      <a href="#practice" data-i18n="navPractice">Practice</a><a href="#progress" data-i18n="navProgress">Progress</a>
+    </nav>
+    <div class="top-actions"><button id="languageBtn" class="btn btn-quiet" type="button">हिन्दी</button><button id="themeBtn" class="icon-btn" type="button" aria-label="Toggle theme">☼</button><button class="mobile-menu icon-btn" id="menuBtn" aria-label="Open menu">☰</button></div>
+  </header>
+  <main>
+    <section class="hero" id="dashboard">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span><span data-i18n="eyebrow">YOUR SMARTER STUDY SPACE</span></div>
+        <h1 data-i18n="heroTitle">Learn smarter.<br><span>Achieve more.</span></h1>
+        <p data-i18n="heroText">Everything you need for your CBSE journey, organised in one calm and focused space.</p>
+        <div class="hero-actions"><a href="#library" class="btn btn-primary" data-i18n="explore">Explore study library <span>↗</span></a><a href="#practice" class="btn btn-outline" data-i18n="takeQuiz">Take a quick quiz</a></div>
+        <div class="hero-meta"><div class="avatar-stack"><span>10</span><span>12</span><span>✦</span></div><span data-i18n="heroMeta">Made for Class 10 &amp; 12 learners</span></div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="study-card card-main"><div class="card-top"><span class="mini-icon">✦</span><span>STUDY SESSION</span><span class="live-dot"></span></div><div class="book-illustration"><div class="book book-back"></div><div class="book book-front"><span>SH</span></div><div class="sparkle">✧</div></div><div class="card-main-title">Your next big idea<br>starts here.</div><div class="card-progress"><span>Keep your streak alive</span><b>✦</b></div><div class="progress-line"><i></i></div></div>
+        <div class="float-chip chip-one">✎ <span>Make notes</span></div><div class="float-chip chip-two">✓ <span>Track progress</span></div><div class="float-chip chip-three">⌘ <span>Practice daily</span></div>
+      </div>
+    </section>
+    <section class="stats-grid" aria-label="Study overview">
+      <article class="stat-card"><span class="stat-icon violet">▤</span><div><strong id="savedCount">0</strong><span data-i18n="savedTopics">Saved topics</span></div></article>
+      <article class="stat-card"><span class="stat-icon pink">✓</span><div><strong id="completedCount">0</strong><span data-i18n="completed">Topics completed</span></div></article>
+      <article class="stat-card"><span class="stat-icon blue">◎</span><div><strong id="quizCount">0</strong><span data-i18n="quizzesTaken">Quizzes taken</span></div></article>
+      <article class="stat-card"><span class="stat-icon gold">⚡</span><div><strong id="bestScore">—</strong><span data-i18n="bestScore">Best quiz score</span></div></article>
+    </section>
+
+    <section class="section" id="library">
+      <div class="section-heading"><div><div class="eyebrow">THE LEARNING LIBRARY</div><h2 data-i18n="libraryTitle">Find your next topic</h2><p data-i18n="librarySub">Choose your class, stream and subject to get started.</p></div><span class="section-count">01 / LIBRARY</span></div>
+      <div class="filter-panel">
+        <div class="field"><label for="classSelect" data-i18n="classLabel">CLASS</label><select id="classSelect"><option value="10">Class 10</option><option value="12">Class 12</option></select></div>
+        <div class="field" id="streamField"><label for="streamSelect" data-i18n="streamLabel">STREAM</label><select id="streamSelect"><option value="Science">Science</option><option value="Commerce">Commerce</option><option value="Arts">Arts</option></select></div>
+        <div class="field"><label for="subjectSelect" data-i18n="subjectLabel">SUBJECT</label><select id="subjectSelect"></select></div>
+        <div class="field search-field"><label for="searchInput" data-i18n="searchLabel">SEARCH</label><div class="search-wrap"><span>⌕</span><input id="searchInput" type="search" placeholder="Search chapters, notes..." data-i18n-placeholder="searchPlaceholder"></div></div>
+      </div>
+      <div class="content-layout">
+        <aside class="subject-sidebar"><div class="sidebar-title" data-i18n="subjects">SUBJECTS</div><div id="subjectList" class="subject-list"></div><div class="sidebar-tip"><span>✦</span><b data-i18n="tipTitle">Study tip</b><p data-i18n="tipText">Small, consistent study sessions beat last-minute cramming.</p></div></aside>
+        <div class="chapter-area"><div class="chapter-heading"><div><h3 id="selectedSubjectTitle">Mathematics</h3><p id="chapterCount">Sample learning materials</p></div><span class="pill">CURATED FOR YOU</span></div><div id="chapterGrid" class="chapter-grid"></div><div id="emptyState" class="empty-state hidden">No matching chapters. Try another search.</div></div>
+      </div>
+    </section>
+
+    <section class="section practice-section" id="practice">
+      <div class="section-heading"><div><div class="eyebrow">TEST YOURSELF</div><h2 data-i18n="practiceTitle">Practice makes progress</h2><p data-i18n="practiceSub">Try a short sample quiz and track your score.</p></div><span class="section-count">02 / PRACTICE</span></div>
+      <div class="practice-card"><div class="practice-copy"><span class="practice-icon">✧</span><h3 data-i18n="quizTitle">Daily knowledge check</h3><p data-i18n="quizText">A quick sample quiz to warm up your brain. More subject-wise tests can be added as you build your library.</p><div class="quiz-tags"><span>5 QUESTIONS</span><span>INSTANT SCORE</span><span>CLASS 10</span></div><button class="btn btn-primary" id="startQuiz" data-i18n="startQuiz">Start sample quiz <span>→</span></button></div><div class="quiz-preview"><div class="preview-top"><span>QUICK QUIZ</span><span>✦ 05</span></div><div class="preview-question">If 2x + 5 = 15,<br>what is the value of x?</div><div class="preview-option correct">A. 5 <span>✓</span></div><div class="preview-option">B. 10</div><div class="preview-option">C. 15</div><div class="preview-option">D. 20</div></div></div>
+    </section>
+
+    <section class="section progress-section" id="progress">
+      <div class="section-heading"><div><div class="eyebrow">YOUR JOURNEY</div><h2 data-i18n="progressTitle">Progress, at a glance</h2><p data-i18n="progressSub">Your activity is stored privately in this browser.</p></div><span class="section-count">03 / PROGRESS</span></div>
+      <div class="progress-layout"><div class="progress-panel"><div class="panel-heading"><h3 data-i18n="learningProgress">Learning progress</h3><span class="muted-label">LOCAL</span></div><div class="big-progress"><div class="progress-ring" id="progressRing"><div><strong id="progressPercent">0%</strong><span data-i18n="complete">complete</span></div></div><div><b id="progressSummary">0 topics completed</b><p data-i18n="progressHint">Mark a chapter as complete from its study panel to see your progress grow.</p></div></div></div><div class="progress-panel bookmarks-panel"><div class="panel-heading"><h3 data-i18n="bookmarks">Your bookmarks</h3><span class="bookmark-count" id="bookmarkCount">0 saved</span></div><div id="bookmarkList" class="bookmark-list"><p class="muted-text">Your saved topics will appear here.</p></div></div></div>
+    </section>
+  </main>
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">S</span><span>STUDY<span class="brand-accent">HUB</span></span></a><p data-i18n="footerText">A student-friendly learning space. Built for practice, not pressure.</p><span>© <span id="year"></span> STUDY HUB</span></footer>
+
+  <div class="modal-backdrop hidden" id="studyModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="modal"><button class="modal-close" data-close="studyModal" aria-label="Close">×</button><div class="eyebrow">STUDY MATERIAL</div><h2 id="modalTitle">Chapter title</h2><div class="modal-meta" id="modalMeta"></div><div id="modalContent" class="modal-content"></div><div class="modal-actions"><button id="bookmarkBtn" class="btn btn-outline">☆ Save topic</button><button id="completeBtn" class="btn btn-primary">Mark as complete ✓</button><button id="downloadBtn" class="btn btn-quiet">↓ Download notes</button></div></div></div>
+  <div class="modal-backdrop hidden" id="quizModal" role="dialog" aria-modal="true" aria-labelledby="quizModalTitle"><div class="modal quiz-modal"><button class="modal-close" data-close="quizModal" aria-label="Close">×</button><div class="eyebrow">PRACTICE MODE</div><h2 id="quizModalTitle">Quick knowledge check</h2><div class="quiz-progress"><span id="quizStep">Question 1 of 5</span><div><i id="quizProgressBar"></i></div></div><div id="quizQuestion" class="quiz-question"></div><div id="quizOptions" class="quiz-options"></div><div id="quizFeedback" class="quiz-feedback"></div><div class="modal-actions"><button id="nextQuestion" class="btn btn-primary" disabled>Next question →</button></div></div></div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>

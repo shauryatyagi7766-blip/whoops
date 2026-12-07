@@ -1,0 +1,28 @@
+.qa-page{max-width:1000px;margin:0 auto;padding:52px 26px 90px}
+.qa-intro{margin-bottom:28px}
+.qa-intro h1{font:600 clamp(34px,6vw,52px) 'Space Grotesk';letter-spacing:-.05em;margin:12px 0}
+.qa-intro p{max-width:720px;color:var(--muted);font-size:14px;line-height:1.7}
+.qa-class-tabs{display:flex;gap:8px;margin:24px 0 16px}
+.qa-class-tab{border:1px solid var(--line);border-radius:11px;background:var(--panel);color:var(--muted);padding:11px 20px;font-weight:700;cursor:pointer;min-height:44px}
+.qa-class-tab.active,.qa-class-tab:hover{background:#8f65d51c;border-color:#9b76db88;color:var(--text)}
+.qa-filters{display:grid;grid-template-columns:230px 1fr;gap:12px;background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:15px;margin-bottom:22px}
+.qa-chapter-heading{display:flex;align-items:baseline;justify-content:space-between;gap:14px;margin-bottom:13px}
+.qa-chapter-heading h2,.qa-next-batch h2{font:600 22px 'Space Grotesk';margin:0}
+.qa-chapter-heading p{font-size:11px;color:var(--muted)}
+.qa-chapter-list{display:grid;gap:12px}
+.qa-chapter-card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}
+.qa-chapter-card h3{font:600 16px 'Space Grotesk';margin:0 0 14px}
+.qa-resource{font-size:10px;color:#c5a6ff;text-decoration:none}
+.qa-resource:hover{text-decoration:underline}
+.qa-pair{border-top:1px solid var(--line);padding:13px 0}
+.qa-pair:last-child{padding-bottom:0}
+.qa-question{font-weight:700;font-size:12px;margin:0 0 7px}
+.qa-answer{font-size:12px;line-height:1.65;color:var(--muted);margin:0}
+.qa-answer[lang="hi"]{margin-top:5px}
+.qa-label{color:#c5a6ff;font-size:9px;letter-spacing:.08em;font-weight:700}
+.qa-next-batch{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:24px}
+.qa-next-batch h2{margin-top:10px}
+.qa-next-batch p{color:var(--muted);font-size:13px;line-height:1.7}
+.qa-footer{max-width:1000px;margin:0 auto;padding:20px 26px 32px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:11px;color:var(--muted)}
+.qa-footer a{color:#c5a6ff}
+@media(max-width:640px){.qa-page{padding:35px 17px 65px}.qa-filters{grid-template-columns:1fr}.qa-chapter-heading{align-items:flex-start;flex-direction:column;gap:0}.qa-chapter-card{padding:15px}.qa-footer{padding:18px 17px 26px}}

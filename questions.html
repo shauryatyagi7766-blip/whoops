@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#100b20">
+  <meta name="description" content="Bilingual chapter-wise CBSE revision questions for Study Hub.">
+  <title>Chapter Q&amp;A — STUDY HUB</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="questions.css">
+</head>
+<body data-page="questions">
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="Study Hub home"><span class="brand-mark">S</span><span>STUDY<span class="brand-accent">HUB</span></span></a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="index.html#dashboard">Home</a><a href="index.html#library">Library</a><a href="questions.html" aria-current="page">Q&amp;A Bank</a>
+    </nav>
+  </header>
+  <main class="qa-page">
+    <section class="qa-intro">
+      <div class="eyebrow"><span class="pulse"></span>CHAPTER-WISE REVISION</div>
+      <h1>Questions &amp; Answers</h1>
+      <p>Browse the Class 10 chapter topics currently in Study Hub. Each set is an original quick-revision aid, not an official CBSE answer key.</p>
+    </section>
+    <div class="qa-class-tabs" role="tablist" aria-label="Choose class">
+      <button class="qa-class-tab active" id="class10Tab" type="button" role="tab" aria-selected="true" aria-controls="class10Panel">Class 10</button>
+      <button class="qa-class-tab" id="class12Tab" type="button" role="tab" aria-selected="false" aria-controls="class12Panel">Class 12</button>
+    </div>
+    <section id="class10Panel" class="qa-panel" role="tabpanel" aria-labelledby="class10Tab">
+      <div class="qa-filters">
+        <div class="field"><label for="qaSubject">SUBJECT</label><select id="qaSubject"></select></div>
+        <div class="field search-field"><label for="qaSearch">SEARCH</label><div class="search-wrap"><span>⌕</span><input id="qaSearch" type="search" placeholder="Search chapters or questions"></div></div>
+      </div>
+      <div class="qa-chapter-heading"><h2 id="qaSubjectTitle"></h2><p id="qaChapterCount"></p></div>
+      <div id="qaChapterList" class="qa-chapter-list"></div>
+      <div id="qaEmpty" class="empty-state hidden">No chapters match your search.</div>
+    </section>
+    <section id="class12Panel" class="qa-panel hidden" role="tabpanel" aria-labelledby="class12Tab">
+      <div class="qa-next-batch">
+        <div class="eyebrow">NEXT BATCH</div>
+        <h2>Class 12 Q&amp;A</h2>
+        <p>Class 12 questions will be added after the Class 10 question bank is completed.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="qa-footer"><a href="index.html#library">← Back to the Study Hub library</a><span>Original revision material · Verify prescribed topics with your school</span></footer>
+  <script>window.STUDY_HUB_QA_PAGE = true;</script>
+  <script src="script.js"></script>
+  <script src="questions.js"></script>
+</body>
+</html>

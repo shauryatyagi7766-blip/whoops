@@ -6,6 +6,7 @@ A responsive, static starter website for CBSE Class 10 and Class 12 students. It
 - `index.html` — page structure and interface
 - `style.css` — responsive dark/violet design
 - `script.js` — sample chapter data, search, filters, bookmarks, progress and quiz
+- `questions.html`, `questions.css`, `questions.js` — separate bilingual revision page for current Class 10 catalog entries
 - `README.md` — these instructions
 
 ## Run locally
@@ -13,7 +14,7 @@ Open `index.html` in a modern browser. For a local server, you can use VS Code's
 
 ## Publish with GitHub Pages
 1. Create a GitHub repository named `study-hub` (repository names cannot contain spaces).
-2. Upload all four files to the repository's root folder. Make sure `index.html` is at the top level.
+2. Upload all project files to the repository's root folder. Make sure `index.html` is at the top level.
 3. Open **Settings → Pages**.
 4. Under **Build and deployment**, choose **Deploy from a branch**.
 5. Select branch **main** and folder **/(root)**, then click **Save**.
@@ -27,3 +28,7 @@ Bookmarks, completed-topic marks and quiz scores are stored in the current brows
 
 ## Customising subjects and chapters
 Open `script.js` and edit the `data` object near the top. For Class 10, add subjects and chapter arrays under `data["10"]`. For Class 12, add subjects under the relevant `Science`, `Commerce` or `Arts` stream in `data["12"]`. Each chapter is an array containing its title and short description.
+
+Official CBSE resource links are mapped by class and subject in `script.js`. When adding a subject with chapters, add its official CBSE subject-resource URL to `officialResources` for the matching class. Clicking a chapter card opens that resource in a new tab; use its **Study Panel** button for the existing bookmark and progress tools.
+
+The Q&amp;A page is linked from the main navigation. Its Class 10 view follows the chapter entries currently in the sample catalog; it is not a complete CBSE syllabus or official answer key. Class 12 Q&amp;A content is not included yet.
